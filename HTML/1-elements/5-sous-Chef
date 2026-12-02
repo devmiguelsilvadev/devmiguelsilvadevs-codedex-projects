@@ -1,0 +1,16 @@
+<!-- Write code below 💖 -->
+
+<body>
+  <h2>Pudim</h2>
+  <p>Ingredientes (8 porções):</p>
+  <ul>
+    <li>1 lata de leite condensado</li>
+    <li>1 lata de leite (medida da lata de leite condensado)</li>
+    <li>3 ovos inteiros</li>
+  </ul>
+  <p>Instruções</p>
+  <ol>
+    <li>Primeiro, bata bem os ovos no liquidificador.</li>
+    <li>Acrescente o leite condensado e o leite, e bata novamente.</li>
+  </ol>
+</body>
